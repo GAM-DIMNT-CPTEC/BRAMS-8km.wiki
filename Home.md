@@ -9,8 +9,8 @@ Foram escolhidos dois casos independents para avaliação do BRAMS 8km fazendo u
 * Execução da Rodada 2: de 05 a 12 de janeiro de 2022 - Chuvas intensas que ocorreram no final de janeiro no litoral norte de São Paulo; deverá ser iniciada 1 dia antes do final do período, gerando 24 horas de previsão
 
 **Local de armazenamento da Rodada 1:**
-Versão 1: MF G. Thompson: /mnt/beegfs/denis.eiras/ioper_brams6.0_2run_branch_pre-oper_saulo_MicroThompson
-Versão 2: MF GFDL: /mnt/beegfs/denis.eiras/ioper_brams6.0_3run_branch_pre-oper_saulo_MicroGFDL
+Versão 1: MF G. Thompson: 
+/mnt/beegfs/denis.eiras/ioper_brams6.0_2run_branch_pre-oper_saulo_MicroThompson
 
-Rodada antiga:
-Local de armazenamento da Rodada 1: /mnt/beegfs/denis.eiras/ioper_brams6.0/202101*00/dataout/POST/
+Versão 2: MF GFDL: 
+/mnt/beegfs/denis.eiras/ioper_brams6.0_3run_branch_pre-oper_saulo_MicroGFDL
